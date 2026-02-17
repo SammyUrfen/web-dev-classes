@@ -1,0 +1,74 @@
+* {
+    color: #fff;
+    text-decoration: none;
+}
+
+
+header {
+    background-color: lightslategray;
+    color: honeydew;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+.logo {
+    width: 15rem;
+    margin-left: 1rem;
+}
+.nav_section {
+    justify-content: space-between;
+}
+.nav_section a{
+    margin-left: 1.5rem;
+    font-size: 1.6rem;
+    padding-top: 20px;
+}
+.Name {
+    font-size: 3rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+main {
+    background-color: gray;
+    display: flex;
+    justify-content: space-evenly;
+}
+.photo {
+    width: 35rem;
+    padding-top: 1rem;
+    padding-left: 1rem;
+}
+.main_name {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    color: cornsilk;
+}
+.about {
+    padding: 1rem;
+    background-color: lightslategrey;
+}
+.description {
+    font-size: 1.1rem;
+}
+.qualifications {
+    padding: 1.5rem;
+    display: flex;
+    background-color: gray;
+    justify-content: space-around;
+}
+.projects {
+    background-color: slategrey;
+}
+.builds {
+    justify-content: space-around;
+}
+.contact {
+    background-color: teal;
+}
+.form {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}

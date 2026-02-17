@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+    <style>
+        *{
+            text-decoration: none;
+            margin: 0%;
+            padding: 0.05px;
+        }
+        html{
+            background-color: blanchedalmond;
+            height: 40000px;
+        }
+        div.form{
+            width: 100%;
+            display: flex;
+            justify-content: center;
+        }
+        div.labels{
+            display: flex;
+            flex-direction: column;
+            margin: 10rem 0rem 0rem 0rem;
+            padding: 1.2rem;
+            background-color: darkcyan;
+            border-radius: 1rem;
+            font-size: 1.6rem;
+            height: 12rem;
+            justify-content: space-between;
+        }
+        .name, .email, .password{
+            margin-top: 1rem;
+            display: flex;
+            justify-content: space-between;
+        }
+        .submit{
+            width: 6rem;
+            align-self: center;
+            margin-top: 1rem;
+            border-radius: 1rem;
+            background-color: navajowhite;
+        }
+        input{
+            width: 12rem;
+            height: 1.5rem;
+            border-radius: 1rem;
+            padding-left: 0.5rem;
+            margin-left: 0.5rem;
+        }
+        .submit:hover{
+            background-color: lightgreen;
+        }
+
+        div.navbar{
+            margin: 0%;
+            position: fixed;
+            background-color: lightpink;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 5rem;
+
+        }
+        h1.name{
+            font-family: "Dancing Script", cursive;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 3rem;
+            padding-left: 3rem;
+            color: navy;
+        }
+        div.links{
+            margin-right: 8rem;
+            font-size: 2rem;
+        }
+        a{
+            color: darkslategrey;
+            margin-right: 1rem;
+        }
+        div.holder{
+            display: flex;
+            justify-content: center;
+        }
+        div.profile{
+            padding: 20px;
+            width: 35rem;
+            margin: 12rem;
+            background-color: darkcyan;
+            border-radius: 25px;
+            box-shadow: 10px 10px;
+        }
+        #name{
+            background-color: darkcyan;
+            color: khaki;
+            display: flex;
+            justify-content: center;
+        }
+        #text{
+            background-color: darkcyan;
+            color: beige;
+            font-size: 17px
+        }
+        .halwai{
+            border-radius: 15px; 
+            width: 34rem; 
+            height: 20rem;
+        }
+        .profile:hover{
+            padding: 20px;
+            width: 37rem;
+            margin: 12rem;
+            background-color: darkcyan;
+            border-radius: 25px;
+            box-shadow: 10px 10px;
+            -webkit-box-shadow:0px 0px 105px 15px rgba(250,255,112,0.9);
+            -moz-box-shadow: 0px 0px 105px 15px rgba(250,255,112,0.9);
+            box-shadow: 0px 0px 105px 15px rgba(250,255,112,0.9);
+
+            #name{
+            background-color: darkcyan;
+            color: khaki;
+            display: flex;
+            justify-content: center;
+            }
+            .halwai{
+                width: 36rem; 
+                height: 21rem;
+            }
+            #text{
+                background-color: darkcyan;
+                color: beige;
+                font-size: 17.5px
+            }
+        }
+
+        .base{
+            width: 500px;
+            border-top: 5px solid gray;
+            margin: auto;
+            text-align: center;
+            position: relative;
+            padding: 0 0 30px;
+        }
+        .penholder{
+            width: 30px;
+            height: 20px;
+            background: black;
+            margin: auto;
+            border-radius: 0 0 50% 50%
+        }
+        .thread{
+            display: inline-block;
+            width: 2px;
+            height: 200px;
+            background: black;
+            border-radius: 5px;
+            position: relative;
+            transform-origin: 50% 0;
+            animation: moveIt 2.5s ease-in-out infinite;
+        }
+        .thread:after {
+            content: "";
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: red;
+            border: 2px solid white;
+            top: -4.5px;
+            left: -3.5px;
+          }
+        .pendulum{
+            width: 20px;
+            height: 20px;
+            background-color: cadetblue;
+            border-radius: 50%;
+            position: absolute;
+            bottom: -10px;
+            left: -9px;
+        }
+        @keyframes moveIt {
+            0%, 100% {
+                transform: rotate(45deg);
+            }
+            50% {
+                transform: rotate(-45deg);
+            }
+        }
+        .table{
+            margin: 5rem 0 5rem 0;
+            padding-top: 4rem;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        table, th, td{
+            border: 2px solid midnightblue;
+            border-collapse: collapse;
+            padding: 1rem;
+            text-align: center;
+        }
+        table{
+            background-color: olive;
+            color: powderblue;
+            font-size: larger;
+            font-family: "Inconsolata", monospace;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            font-variation-settings:"wdth" 100;
+        }
+
+        .move{
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+        }
+        .block1{
+            width: 4rem;
+            height: 4rem;
+            background-color: chocolate;
+            animation: dance 4s ease-in-out infinite;
+        }
+
+        @keyframes dance {
+            0%, 100% {
+                transform: translateX(0);
+            }
+            25% {
+                transform: translateX(700px);
+            }
+            50% {
+                transform: translateY(400px);
+            }
+            75% {
+                transform: translateY(-700px);
+            }
+        }
+        .block2{
+            width: 4rem;
+            height: 4rem;
+            background-color: chocolate;
+            animation: dance2 4s ease-in-out infinite;
+        }
+
+        @keyframes dance2 {
+            0%, 100% {
+                transform: translateX(0);
+            }
+            25% {
+                transform: translateX(-700px);
+            }
+            50% {
+                transform: translateY(400px);
+            }
+            75% {
+                transform: translateY(-700px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h1 class="name">Ajij Uttam</h1>
+        <div class="links">
+            <a href="#profile">Home</a>
+            <a href="">About</a>
+            <a href="#form">Contact</a>
+        </div>
+    </div>
+    <div class="holder" id="profile">
+        <div class="profile">
+            <img src="halwai.jpg" alt="profile pic"  class="halwai">
+            <br><br>
+            <h2 id="name">Scaler Halwai</h2>
+            <br>
+            <p id="text">I am a hard-working and driven individual who isn't afraid to face a challenge. I'm passionate about my work and I know how to get the job done. I would describe myself as an open and honest person who doesn't believe in misleading other people and tries to be fair in everything I do.</p>
+        </div>
+    </div>
+    <div class="base">
+        <div class="penholder"></div>
+        <div class="thread">
+          <div class="pendulum"></div>
+        </div>
+    </div>
+    <div class="table">
+        <table>
+            <tr>
+                <th>Asus</th>
+                <th>Amd</th>
+                <th>Intel</th>
+                <th>Nvidia</th>
+                <th>Radeon</th>
+            </tr>
+            <tr></tr>
+                <th>Laptop</th>
+                <th>Performance</th>
+                <th>Performance</th>
+                <th>Performance</th>
+                <th>Performance</th>
+            </tr>
+            <tr>
+                <th>Laptop</th>
+                <th>Price</th>
+                <th>Price</th>
+                <th>Price</th>
+                <th>Price</th>
+            </tr>
+        </table>
+    </div>
+    <div class="move">
+        <div class="block1"></div>
+        <div class="block2"></div>
+    </div>
+    <div class="form" id="form">
+        <form>
+            <div class="labels">
+                <label for="name" class="name">Name: <input type="text" name="name"></label>
+                <label for="email" class="email">Email: <input type="email" name="email"></label>
+                <label for="password" class="password">Password: <input type="password" name="password"></label>
+                <button type="submit" class="submit">Submit</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

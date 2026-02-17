@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <style>
+        html {
+            background-color: cornsilk;
+        }
+        .drinks {
+            display: flex;
+        }
+        .checkbox {
+            width: 400px;
+        }
+        .drink_png {
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <h1>Survey Form</h1>
+    <form>
+        <label>Name</label>
+        <input type="text" placeholder="First-midlle-last"/>
+
+        <br>
+        <br>
+        <label>E-mail</label>
+        <input type="email" placeholder="someone@example.com"/>
+        <br>
+
+        <br>
+        <label>Password</label>
+        <input type="password" placeholder="can use _a-z0-9"/>
+        <br>
+
+        <br>
+        <label>Phone no.</label>
+        <input type="number" maxlength="10" minlength="10" placeholder=""/>
+        <br>
+
+        <br>
+        <label>Date of Birth</label>
+        <input type="date" placeholder=""/>
+        <br>
+
+        <br>
+        <label>Did you like the class</label>
+        <br>
+        <label >Yes</label><input name="class" type="radio" placeholder=""/>
+        <label >No</label><input name="class" type="radio" placeholder=""/>
+        <br>
+
+        <br>
+        <label>What did you like/dislike about the class</label>
+        <textarea name="class_likeness" id="class_likeness"></textarea>
+        <h4>Favorite drinks</h4>
+        <div class="drinks">
+            <div class="checkbox">
+                <!--br--><input type="checkbox" placeholder=""/><label >Fruit juice</label>
+                <br><input type="checkbox" placeholder=""/><label >Fruit milkshake</label>
+                <br><input type="checkbox" placeholder=""/><label >Mojito</label>
+                <br><input type="checkbox" placeholder=""/><label >Tea</label>
+                <br><input type="checkbox" placeholder=""/><label >Cofee</label>
+                <br><input type="checkbox" placeholder=""/><label >Water</label>
+            </div>
+
+            <div class="drink_png">
+                <img src="fruit_juice.jpeg" alt="fruit_juice" width="20%"/>
+                <img src="fruit_milkshake.jpeg" alt="fruit_milkshake" width="20%"/>
+                <img src="mojito.jpeg" alt="mojito" width="20%"/>
+                <img src="tea.jpeg" alt="tea" width="20%"/>
+                <img src="coffee.jpeg" alt="coffee" width="20%"/>
+                <img src="water.jpeg" alt="water" width="20%"/>
+            </div>
+
+        </div>
+
+        <br>
+        <label>Gender --</label>
+        <label>Male</label><input name="gender" type="radio"/><label>Female</label><input name="gender" type="radio"/><label>Foodsexual</label><input name="gender" type="radio">
+
+        <br><br><br>
+        <h4>Education</h4>
+        <select name="Education">
+            <option>None</option>
+            <option>School Dropout</option>
+            <option>High School(10)</option>
+            <option>High School(12)</option>
+            <option>Graduate</option>
+            <option>Post Graduate</option>
+            <option>Masters</option>
+            <option>Phd.</option>
+        </select>
+
+        <br><br>
+        <h4>Certificate of education</h4>
+        <input type="file" name="" id="">
+        <br>
+        <br>
+        <br>
+        <label>Message</label>
+        <textarea name="" re id=""></textarea>
+
+    </form>
+</body>
+</html>

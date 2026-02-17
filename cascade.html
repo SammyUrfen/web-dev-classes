@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sofadi+One&display=swap" rel="stylesheet">
+    <title>Cascade</title>
+
+    <!-- <script src="script.js"></script> -->
+
+    <style>
+        html{
+            font-family: "Sofadi One", system-ui;
+            font-weight: 400;
+            font-style: normal;
+            background-color: darkslategrey;
+            box-sizing: border-box;
+        }
+        #h_1 {
+            font-size: 2.5rem;
+            padding-top: 2rem;
+            display: flex;
+            justify-content: center;
+            color: azure !important;
+        }
+        .boxes {            
+            border: 3px solid bisque;
+            background-color: wheat;
+            height: 40rem;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            border-radius: 10%;
+            margin: 40px 50px 10px 50px;
+            justify-content: space-between;
+        }
+        .first, .second {
+            background-color: inherit;
+            display: flex;
+            justify-content: space-around;
+            margin: 35px 0px 35px 0px;
+        }
+        .one, .two, .three, .four {
+            border-radius: 15%;
+            margin: 15px;
+            height: 10rem;
+            width: 10rem;
+            display: flex;
+            justify-content: center;
+            align-items: top;
+            background-color: palevioletred;
+        }
+        h3 {
+            background-color: palevioletred;
+            align-items: top;
+        }
+
+        /* New styles that apply when the button is clicked */
+        .clicked .one, 
+        .clicked .two, 
+        .clicked .three, 
+        .clicked .four,
+        .clicked h3{
+            background-color: lightgreen;
+            transform: scale(1.1);
+            transition: all 0.3s ease;
+        }
+        .clicked #h_1{
+            color: plum;
+        }
+        .clicked .boxes, 
+        .clicked #h_1 {
+            animation: rotate 3s ease-in-out infinite;
+        }
+        @keyframes rotate {
+            0%,100% {
+                transform: rotate(0deg);
+            }
+            25% {
+                transform: rotate(90deg);
+            }
+            50% {
+                transform: rotate(180deg);
+            }
+            75% {
+                transform: rotate(270deg);
+            }
+        }
+
+        .clicked .btn {
+            animation: springIn 3s ease-in-out infinite;
+        }
+        @keyframes springIn {
+            0% { transform: scale(0.0); animation-timing-function: cubic-bezier(0.33333, 0.66667, 0.66667, 1) }
+            69.0983% { transform: scale(1.2); animation-timing-function: cubic-bezier(0.33333, 0, 0.66667, 0.33333) }
+            100% { transform: scale(1.0) }
+        }
+
+        .btn_box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .btn {
+            font-size: 1.5rem;
+            color: bisque;
+            background-color: darkgoldenrod;
+            border: 3px solid bisque;
+            border-radius: 15%;
+            padding: 10px;
+            margin: 20px;
+        }
+        .btn:hover {
+            background-color: lightskyblue;
+            color: rgb(89, 153, 89);
+            border-color: palegreen;
+        }
+        .btn:active {
+            transform: scale(0.87);
+        }
+    </style>
+</head>
+<body>
+    
+    <h1 class="heading_1" id="h_1" style="color: cyan;">Am I heading 1?</h1>
+    <div class="all">
+        <div class="boxes">
+            <div class="first">
+                <div class="one"><h3>one</h3></div>
+                <div class="two"><h3>two</h3></div>
+            </div>
+            <div class="second">
+                <div class="three"><h3>three</h3></div>
+                <div class="four"><h3>four</h3></div>
+            </div>
+        </div>
+    </div>
+    <div class="btn_box">
+        <button class="btn" id="changeStyleBtn">Don't click</button>
+    </div>
+
+    <script>
+        // Select the button and boxes container
+        const button = document.getElementById('changeStyleBtn');
+        const boxes = document.querySelector('html');
+
+        // Add an event listener to the button
+        button.addEventListener('click', function() {
+            // Toggle the "clicked" class on the .boxes element
+            boxes.classList.toggle('clicked');
+        });
+    </script>
+
+</body>
+</html>
